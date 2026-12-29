@@ -1,0 +1,26 @@
+{
+  "name": "dentos-demo",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sucrase": "^3.35.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
